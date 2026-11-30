@@ -368,6 +368,27 @@ in
               }
 
               {
+                name = "sBots";
+                bookmarks = [
+
+                  {
+                    name = "Graphana";
+                    url = "https://glowingdate3125.grafana.net/d/be4zdbd/sbots-alerts-overview?from=now-30m&to=now&timezone=browser";
+                  }
+
+                  {
+                    name = "Gemini Usage";
+                    url = "https://aistudio.google.com/usage?project=gen-lang-client-0825166027&timeRange=last-hour";
+                  }
+
+                  {
+                    name = "Openrouter Usage";
+                    url = "https://openrouter.ai/workspaces/default/activity?from=2026-11-28T14:15:15.991Z&to=2026-11-29T14:15:15.991Z";
+                  }
+                ];
+              }
+
+              {
                 name = "Travel";
                 bookmarks = [
 
