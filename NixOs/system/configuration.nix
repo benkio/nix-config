@@ -25,7 +25,7 @@ in
   system = {
     autoUpgrade.enable = true;
     autoUpgrade.allowReboot = false;
-    stateVersion = "26.05";
+    stateVersion = "26.11";
   };
 
   imports = [

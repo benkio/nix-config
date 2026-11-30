@@ -21,7 +21,7 @@
       XDG_CURRENT_DESKTOP = "GNOME"; # To trick some app to work on i3 alone, eg gnome-control-center
       SOPS_AGE_KEY_FILE="${config.home.homeDirectory}/.config/sops/age/keys.txt"; # Tell `sops` where the keys are
     };
-    stateVersion = "26.05";
+    stateVersion = "26.11";
     username = "benkio";
     file = {
       ".ghci".text = ''
