@@ -15,10 +15,12 @@
     gimp # Image Editor
     glibcLocales # Locale information for the GNU C Library
     gparted # Partition tool
+    grim # Wayland screenshot utility
     halloy # IRC Client
     kanshi # Wailand equivalent for Autorandr
     gmetronome # Metronome
     libinput # Handles input devices in Wayland compositors and provides a generic X.Org input driver
+    slurp # Wayland region/output selector, used by xdg-desktop-portal-wlr screencast
     lilypond # Music Notation Language
     lshw # List hardware info
     mako # Notification system developed by swaywm maintainer
