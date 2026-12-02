@@ -118,6 +118,19 @@ in
 
   security.rtkit.enable = true; # Pipewire recommemded
   # Enable the X11 windowing system.
+  xdg.portal = {
+    enable = true;
+    wlr.enable = true;
+    extraPortals = [ pkgs.xdg-desktop-portal-gtk ];
+    config = {
+      common.default = [ "gtk" ];
+      sway.default = lib.mkForce [
+        "wlr"
+        "gtk"
+      ];
+    };
+  };
+
   services = {
     openssh.enable = true; # Enable the OpenSSH daemon.
     printing.enable = true; # Enable CUPS to print documents.

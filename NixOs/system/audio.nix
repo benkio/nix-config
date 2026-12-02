@@ -57,12 +57,13 @@ in
 
   # By default PipeWire/WirePlumber drive the ALSA "Capture" mixer from the
   # software volume, which would undo the levels set below. Use software
-  # volume/mute for this card instead and leave its hardware mixer untouched.
+  # volume/mute for the internal microphone source only, leaving playback and
+  # other hardware mixer controls on this card managed normally.
   services.pipewire.wireplumber.extraConfig."10-mic-soft-mixer" = {
     "monitor.alsa.rules" = [
       {
         matches = [
-          { "device.name" = "alsa_card.pci-0000_03_00.6"; }
+          { "node.name" = "~alsa_input.*pci-0000_03_00.6.*"; }
         ];
         actions = {
           "update-props" = {
