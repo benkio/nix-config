@@ -33,6 +33,7 @@ in
     /etc/nixos/hardware-configuration.nix
     ./packages.nix
     ./abcde.nix
+    ./audio.nix
     ../../systemCommon/systemConfig.nix
   ];
 
