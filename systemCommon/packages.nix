@@ -33,6 +33,7 @@
     gnupg1 # Used to sign commits
     gnused # GNU SED Command
     gradle # Build Tool
+    haskell-language-server # Haskell LSP server
     haskellPackages.fourmolu # Haskell Linter
     haskellPackages.hoogle # Hoogle search engine
     hlint # Haskell Linter
