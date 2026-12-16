@@ -10,7 +10,7 @@
     dmidecode # Tool that reads information about your system's hardware from the BIOS according to the SMBIOS/DMI standard
     evince # PDF Viewer
     exfatprogs # EXTFat tool
-    floorp-bin # Web Browser firefox-like
+    firefox # Web Browser
     gcc # C compiler
     gimp # Image Editor
     glibcLocales # Locale information for the GNU C Library

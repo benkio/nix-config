@@ -12,7 +12,7 @@
     ../../homeCommon/gists.nix
     ../../homeCommon/homeConfig.nix
     ../../homeCommon/packages.nix
-    ../../homeCommon/programs/floorp.nix
+    ../../homeCommon/programs/firefox.nix
     ../../homeCommon/programs/programs.nix
     ./emacs.nix
     ./japanese.nix

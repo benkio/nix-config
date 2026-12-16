@@ -81,7 +81,7 @@
       on-window-detected = [
         {
           "if" = {
-            app-id = "org.mozilla.floorp";
+            app-id = "org.mozilla.firefox";
             window-title-regex-substring = "Picture-in-Picture";
           };
           run = "layout floating";
@@ -104,7 +104,7 @@
         }
         {
           "if" = {
-            app-id = "org.mozilla.floorp";
+            app-id = "org.mozilla.firefox";
           };
           run = [
             "move-node-to-workspace 2"

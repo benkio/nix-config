@@ -81,7 +81,7 @@ in
         "${mod}+Mod1+0" = "move container to workspace 10";
         "${mod}+Shift+c" = "reload";
         "${mod}+Shift+r" = "restart";
-        "${mod}+x" = "exec floorp";
+        "${mod}+x" = "exec firefox";
         "${mod}+Shift+b" = "exec blueman-manager";
         "${mod}+e" = "exec nautilus";
         "${mod}+Shift+e" = "exec emacsclient -c -n";
@@ -185,11 +185,11 @@ in
       for_window [app_id="emacs"] fullscreen enable
       for_window [class="Emacs"] fullscreen enable
 
-      assign [app_id="floorp"] workspace number 2
+      assign [app_id="firefox"] workspace number 2
       assign [class="Floorp"] workspace number 2
-      for_window [app_id="floorp"] fullscreen enable
+      for_window [app_id="firefox"] fullscreen enable
       for_window [class="Floorp"] fullscreen enable
-      for_window [app_id="floorp" title="Picture-in-Picture"] floating enable, fullscreen disable
+      for_window [app_id="firefox" title="Picture-in-Picture"] floating enable, fullscreen disable
       for_window [class="Floorp" title="Picture-in-Picture"] floating enable, fullscreen disable
       for_window [app_id="firefox" title="Picture-in-Picture"] floating enable
       for_window [class="firefox" title="Picture-in-Picture"] floating enable

@@ -23,14 +23,10 @@ in
     inherit nur;
   };
 
-  programs.floorp = {
+  programs.firefox = {
     enable = true;
-    # Wrapped floorp-bin breaks macOS code signing and hangs at startup
-    # (NSConnection / AuthorizationCopyRights). Use unwrapped on Darwin:
-    # https://github.com/NixOS/nixpkgs/issues/443380
-    package = if pkgs.stdenv.hostPlatform.isDarwin then pkgs.floorp-bin-unwrapped else pkgs.floorp-bin;
-    # Allow HM to apply Floorp policies via macOS defaults with unwrapped package.
-    darwinDefaultsId = if pkgs.stdenv.hostPlatform.isDarwin then "app.floorp.Floorp" else null;
+    # Nixpkgs' wrapped firefox is not supported on Darwin; use the prebuilt binary there.
+    package = if pkgs.stdenv.hostPlatform.isDarwin then pkgs.firefox-bin else pkgs.firefox;
     profiles.benkio = {
       id = 0;
       extensions.packages = with pkgs.nur.repos.rycee.firefox-addons; [

@@ -13,7 +13,7 @@
     ../../homeCommon/gists.nix
     ../../homeCommon/homeConfig.nix
     ../../homeCommon/packages.nix
-    ../../homeCommon/programs/floorp.nix
+    ../../homeCommon/programs/firefox.nix
     ../../homeCommon/programs/programs.nix
     ./emacs.nix
     ./japanese.nix
@@ -78,12 +78,12 @@
     enable = true;
     defaultApplications = {
       "application/pdf" = [ "org.gnome.Evince.desktop" ];
-      "application/x-extension-htm" = "floorp.desktop";
-      "application/x-extension-html" = "floorp.desktop";
-      "application/x-extension-shtml" = "floorp.desktop";
-      "application/x-extension-xht" = "floorp.desktop";
-      "application/x-extension-xhtml" = "floorp.desktop";
-      "application/xhtml+xml" = "floorp.desktop";
+      "application/x-extension-htm" = "firefox.desktop";
+      "application/x-extension-html" = "firefox.desktop";
+      "application/x-extension-shtml" = "firefox.desktop";
+      "application/x-extension-xht" = "firefox.desktop";
+      "application/x-extension-xhtml" = "firefox.desktop";
+      "application/xhtml+xml" = "firefox.desktop";
       "audio/mpeg" = [
         "mpv.desktop"
         "vlc.desktop"
@@ -92,7 +92,7 @@
         "mpv.desktop"
         "vlc.desktop"
       ];
-      "text/html" = [ "floorp.desktop" ];
+      "text/html" = [ "firefox.desktop" ];
       "video/mp4" = [
         "mpv.desktop"
         "vlc.desktop"
@@ -109,9 +109,9 @@
         "mpv.desktop"
         "vlc.desktop"
       ];
-      "x-scheme-handler/chrome" = "floorp.desktop";
-      "x-scheme-handler/http" = "floorp.desktop";
-      "x-scheme-handler/https" = "floorp.desktop";
+      "x-scheme-handler/chrome" = "firefox.desktop";
+      "x-scheme-handler/http" = "firefox.desktop";
+      "x-scheme-handler/https" = "firefox.desktop";
       "x-scheme-handler/tg" = "org.telegram.desktop.desktop";
       "x-scheme-handler/tonsite" = "org.telegram.desktop.desktop";
     };
