@@ -17,6 +17,7 @@
       "cleanclip" # Clipboard management
       "dropbox" # Dropbox
       "jdk-mission-control" # JDK Mission Control
+      "kindle-comic-converter" # Manga Converter for Kindle
       "kdenlive" # Video Editor
       "macfuse" # NTFS Support
       "obs" # Video/screen recorder
