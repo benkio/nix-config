@@ -119,7 +119,8 @@ in
     }
     // lib.optionalAttrs hasWorkSecrets {
       ".config/git/work-url.gitconfig".source =
-        config.lib.file.mkOutOfStoreSymlink config.sops.templates."work-url.gitconfig".path;
+        config.lib.file.mkOutOfStoreSymlink
+          config.sops.templates."work-url.gitconfig".path;
       ".config/git/workspace-work.gitconfig".source =
         config.lib.file.mkOutOfStoreSymlink
           config.sops.templates."workspace-work.gitconfig".path;

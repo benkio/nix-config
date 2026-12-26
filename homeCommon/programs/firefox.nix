@@ -290,6 +290,11 @@ in
                     name = "Nix Versioning - Super useful to install the specific version you need";
                     url = "https://lazamar.co.uk/nix-versions/";
                   }
+
+                  {
+                    name = "FlakeHub - Where to find independent nix flakes";
+                    url = "https://flakehub.com/";
+                  }
                 ];
               }
 
