@@ -81,6 +81,7 @@
     spago # PureScript package manager
     sqlite # SQLite Database
     stack # Haskell Package Manager
+    starship # Minimal, blazing fast, and extremely customizable prompt for any shell
     termdown # Countdown CLI
     tldr # Short Man
     tree # Print the filesystem on terminal
