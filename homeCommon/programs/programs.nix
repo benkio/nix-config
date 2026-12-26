@@ -227,6 +227,10 @@ in
         };
       };
     };
+    starship = {
+      enable = true;
+      enableBashIntegration = true;
+    };
     wezterm = {
       enable = true;
       extraConfig = ''
