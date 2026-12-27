@@ -26,7 +26,7 @@
     esbuild # Javascript Bundler
     eza # Better ls
     fd # Better find
-    ffmpeg-full # CMD Converter audio/video
+    ffmpeg # CMD Converter audio/video
     fontconfig # Utilities for dealing with fonts
     ghc # Haskell Compiler
     ghcid # Haskell GHCID daemon
