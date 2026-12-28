@@ -33,6 +33,7 @@ in
     profiles.benkio = {
       id = 0;
       extensions.packages = with pkgs.nur.repos.rycee.firefox-addons; [
+        aria2-integration
         bitwarden
         darkreader
         grammarly
