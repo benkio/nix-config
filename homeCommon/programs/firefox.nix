@@ -23,6 +23,9 @@ in
     inherit nur;
   };
 
+  # Stable path to the AriaNg web UI (store path changes on every update), used by the bookmark below.
+  home.file.".local/share/ariang".source = "${pkgs.ariang}/share/ariang";
+
   programs.firefox = {
     enable = true;
     # Nixpkgs' wrapped firefox is not supported on Darwin; use the prebuilt binary there.
@@ -301,6 +304,11 @@ in
               {
                 name = "Downloads";
                 bookmarks = [
+
+                  {
+                    name = "AriaNg - aria2 Web UI";
+                    url = "file://${config.home.homeDirectory}/.local/share/ariang/index.html";
+                  }
 
                   {
                     name = "Pirate Bay";
