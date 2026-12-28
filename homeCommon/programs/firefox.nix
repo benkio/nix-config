@@ -36,6 +36,7 @@ in
         aria2-integration
         bitwarden
         darkreader
+        gifs-for-github
         grammarly
         ublock-origin
         sponsorblock
