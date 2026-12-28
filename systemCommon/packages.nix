@@ -25,6 +25,7 @@
     docker # Docker CLI
     docker-compose # Compose Containers
     dust # Better du command
+    dprint # Code formatting platform written in Rust
     elmPackages.elm # Elm programming language
     elmPackages.elm-format # Elm formatter
     esbuild # Javascript Bundler
