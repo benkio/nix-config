@@ -25,6 +25,7 @@ let
     "--conf-path=${config.xdg.configHome}/aria2/aria2.conf"
   ];
   aria2c = lib.getExe config.programs.aria2.package;
+  aria2DownloadDir = "${config.home.homeDirectory}/Downloads/aria2";
   # Keep launchd agent command stable across generations to avoid
   # unnecessary unload/bootstrap cycles on darwin updates.
   megaCmdServer =
@@ -89,7 +90,7 @@ in
       settings = {
         # Basic
         # The directory to store the downloaded file.
-        dir = "${config.home.homeDirectory}/Downloads";
+        dir = aria2DownloadDir;
         # Set the maximum number of parallel downloads for every queue item. See also the --split option. Default: 5
         "max-concurrent-downloads" = "5";
         # Continue downloading a partially downloaded file.
@@ -138,9 +139,8 @@ in
         # Set max upload speed per each torrent in bytes/sec. 0 means unrestricted. Default: 0
         # max-upload-limit=0
         # Specify share ratio. Seed completed torrents until share ratio reaches RATIO. Specify 0.0 if you intend to do seeding regardless of share ratio. Default: 1.0
-        "seed-ratio" = "0.1";
-        # Specify seeding time in (fractional) minutes. Specifying --seed-time=0 disables seeding after download completed.
-        "seed-time" = "0";
+        "seed-ratio" = "2.0";
+        # Seed-time is left unset so only the ratio decides when seeding ends (setting it would stop at whichever limit is hit first).
         # Enable Local Peer Discovery. If a private flag is set in a torrent, aria2 doesn't use this feature for that download even if true is given. Default: false
         # bt-enable-lpd=false
         # Enable IPv4 DHT functionality. It also enables UDP tracker support. If a private flag is set in a torrent, aria2 doesn't use DHT for that download even if true is given. Default: true
