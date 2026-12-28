@@ -24,7 +24,12 @@ let
     "--save-session-interval=60"
     "--conf-path=${config.xdg.configHome}/aria2/aria2.conf"
   ];
-  aria2c = lib.getExe config.programs.aria2.package;
+  aria2cStore = lib.getExe config.programs.aria2.package;
+  # macOS privacy permissions (TCC) are keyed by executable path; the nix store path
+  # changes every generation and stacks duplicate "Files & Folders" entries. On darwin
+  # the daemon runs from a copy at a fixed path, refreshed on each activation.
+  aria2cStable = "${config.home.homeDirectory}/.local/libexec/aria2c";
+  aria2c = if pkgs.stdenv.hostPlatform.isDarwin then aria2cStable else aria2cStore;
   aria2DownloadDir = "${config.home.homeDirectory}/Downloads/aria2";
   # Keep launchd agent command stable across generations to avoid
   # unnecessary unload/bootstrap cycles on darwin updates.
@@ -41,6 +46,17 @@ in
   imports = [ ./bash.nix ];
 
   # aria2 daemon: systemd on Linux (NixOS), launchd on macOS
+  home.activation.aria2StableBinary = lib.mkIf pkgs.stdenv.hostPlatform.isDarwin (
+    lib.hm.dag.entryBetween [ "setupLaunchAgents" ] [ "writeBoundary" ] ''
+      run mkdir -p "$(dirname ${aria2cStable})"
+      # Only replace when changed, so the file (and its permissions) stay untouched otherwise.
+      if ! cmp -s ${aria2cStore} ${aria2cStable}; then
+        run install -m 755 ${aria2cStore} ${aria2cStable}.new
+        run mv -f ${aria2cStable}.new ${aria2cStable}
+      fi
+    ''
+  );
+
   launchd.agents.aria2 = lib.mkIf pkgs.stdenv.hostPlatform.isDarwin {
     enable = true;
     config = {

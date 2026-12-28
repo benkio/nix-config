@@ -26,7 +26,9 @@ in
     bobPaintings = {
       serviceConfig = {
         ProgramArguments = [
-          "${pkgs.bash}/bin/bash"
+          # System tools only: nix store paths change every generation and macOS
+          # privacy permissions (TCC) are keyed by path, which stacks duplicate entries.
+          "/bin/bash"
           "-lc"
           ''
             WALLPAPER_DIR="${home}/wallpapers"
@@ -35,10 +37,10 @@ in
               exit 1
             fi
 
-            WALLPAPER_COUNT=$(${pkgs.findutils}/bin/find -L "$WALLPAPER_DIR" -type f | ${pkgs.coreutils}/bin/wc -l)
+            WALLPAPER_COUNT=$(/usr/bin/find -L "$WALLPAPER_DIR" -type f | /usr/bin/wc -l)
             echo "Wallpaper folder: $WALLPAPER_DIR"
             echo "Wallpaper file count: $WALLPAPER_COUNT"
-            CLEAN=$(${pkgs.findutils}/bin/find -L "$WALLPAPER_DIR" -type f | ${pkgs.coreutils}/bin/shuf -n 1)
+            CLEAN=$(/usr/bin/find -L "$WALLPAPER_DIR" -type f | /usr/bin/sort -R | /usr/bin/head -n 1)
             if [ -n "$CLEAN" ]; then
               echo "Selected wallpaper: $CLEAN"
               /usr/bin/osascript -e "tell application \"System Events\" to tell every desktop to set picture to \"$CLEAN\""

@@ -17,7 +17,10 @@
     enable = true;
     config = {
       ProgramArguments = [
-        "${config.programs.emacs.finalPackage}/Applications/Emacs.app/Contents/MacOS/Emacs"
+        # Stable path (copied by targets.darwin.copyApps) instead of the nix store path:
+        # macOS privacy permissions (TCC) are keyed by path, so a store path would
+        # create a new "Files & Folders" entry on every generation.
+        "${config.home.homeDirectory}/Applications/Home Manager Apps/Emacs.app/Contents/MacOS/Emacs"
         "--fg-daemon"
       ];
       KeepAlive = true;
