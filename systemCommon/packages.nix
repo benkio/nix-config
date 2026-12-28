@@ -10,6 +10,10 @@
     # haskellPackages.fix-imports
     # haskellPackages.apply-refact # Automatic application of hlint suggestions
     autoconf # Unix Configuration Scripts
+    blood # Blood Programming Language
+    blood-skill-nix # Blood Programming Language Skills
+    blood-ui # Libraries for programs that use Blood's ui package
+    tree-sitter-blood # Compiled grammar in parser, with queries/*.scm
     bloop # Scala build server and command-line tool
     bruno # Bruno HTTP Client - Postman Alternative
     bruno-cli # Bruno CLI

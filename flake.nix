@@ -15,6 +15,8 @@
     sops-nix.inputs.nixpkgs.follows = "nixpkgs";
     abcde.url = "github:poddmo/abcde";
     abcde.inputs.nixpkgs.follows = "nixpkgs";
+    blood-nix.url = "github:grisetio/blood-nix";
+    blood-nix.inputs.nixpkgs.follows = "nixpkgs";
   };
   nixConfig = {
     experimental-features = "nix-command flakes";

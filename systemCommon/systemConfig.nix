@@ -24,6 +24,7 @@ in
     inputs.nur.overlays.default
     pureScriptOverlay
     stablePackagesOverlay
+    inputs.blood-nix.overlays.default
   ];
   environment.pathsToLink = [ "/libexec" ]; # links /libexec from derivations to /run/current-system/sw
   time.timeZone = "Europe/London";
