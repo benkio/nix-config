@@ -282,6 +282,11 @@ in
                   }
 
                   {
+                    name = "Hematype - Blood programming language documentation";
+                    url = "https://coordinate-cat.github.io/hematype/";
+                  }
+
+                  {
                     name = "Excuses For Lazy Coders";
                     url = "http://programmerexcuses.com/";
                   }
