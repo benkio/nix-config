@@ -28,6 +28,7 @@
     dprint # Code formatting platform written in Rust
     elmPackages.elm # Elm programming language
     elmPackages.elm-format # Elm formatter
+    elmPackages.elm-json # Elm upgrader
     esbuild # Javascript Bundler
     eza # Better ls
     fd # Better find
