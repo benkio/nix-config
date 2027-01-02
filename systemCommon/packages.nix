@@ -71,7 +71,7 @@
     nmap # Network discovery tool
     nodejs # Event-driven I/O framework for JS
     ntfs3g # NTFS driver
-    opencode # AI coding agent built for the terminal
+    opencode-desktop # AI coding agent built for the terminal (desktop to get the remote pairing)
     ormolu # Haskell formatter
     pkg-config # Queries information about libraries
     process-compose # Simple and flexible scheduler and orchestrator to manage non-containerized applications
